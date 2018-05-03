@@ -1,0 +1,1 @@
+Các gói mạng cáp quang FPT. FPT Telecom là một trong những nhà mạng đi tiên phong trong việc phát triển hạ tầng Internet cáp quang băng thông rộng. Theo đó, hướng đến cuộc cách mạng công nghiệp 4.0, đến năm 2020, khách hàng sử dụng Internet của FPT sẽ có thể sử dụng các gói mạng tối thiểu 45Mbps.
