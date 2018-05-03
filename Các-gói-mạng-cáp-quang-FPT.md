@@ -1,1 +1,8 @@
 Các gói mạng cáp quang FPT. FPT Telecom là một trong những nhà mạng đi tiên phong trong việc phát triển hạ tầng Internet cáp quang băng thông rộng. Theo đó, hướng đến cuộc cách mạng công nghiệp 4.0, đến năm 2020, khách hàng sử dụng Internet của FPT sẽ có thể sử dụng các gói mạng tối thiểu 45Mbps.
+ác gói mạng cáp quang FPT hiện nay đang cung cấp có thể đáp ứng cho nhiều đối tượng khách hàng khác nhau. Dù là đối tượng khách hàng nào, FPT Telecom cũng luôn luôn cố gắng đáp ứng đầy đủ nhu cầu về băng thông, số lượng thiết bị truy cập cũng như sự an toàn khi truy cập Internet cho khách hàng.
+
+Với ưu thế là hạ tầng cáp quang ổn định, tốc độ cao và không giới hạn băng thông như mạng 3G/4G. Các gói mạng cáp quang FPT là giải pháp giúp khách hàng kết nối Internet tiết kiệm chi phí nhất.
+
+Các gói mạng cáp quang FPT dành cho gia đình, cá nhân, sinh viên đăng ký mới bao gồm: Gói F5, tốc độ truy cập 27Mbps. Gói F4, tốc độ truy cập 35Mbps, Gói F3, tốc độ truy cập 45Mbps. Gói F2, tốc độ truy cập 55Mbps. Ngoài ra, ở khu vực ngoại thành TPHCM như khu vực Quận 2, Quận 9, Quận Thủ Đức, Quận Bình Tân, Quận 12, Hóc Môn, một số khu vực Quận 8 … còn được áp dụng chính sách đặc biệt Gói F6,tốc độ truy cập 22Mbps.
+
+Giá các gói mạng của FPT cũng rất cạnh tranh so với các nhà mạng khác. Chỉ từ 150.000đ/tháng là khách hàng đã có thể đăng ký để sử dụng. Hơn nữa, nếu khách hàng tham gia trả trước 6 tháng hoặc 12 tháng tiền cước sẽ được ưu đãi tặng thêm 1 đến 2 tháng cước sử dụng và miễn luôn toàn bộ chi phí lắp đặt, đường dây, modem. Quý khách có thể tham khảo bảng giá các gói cước Internet của FPT [tại đây](https://medium.com/@adthinhpt/c%C3%A1c-g%C3%B3i-m%E1%BA%A1ng-c%C3%A1p-quang-fpt-b7d27c0041f5).
